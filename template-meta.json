@@ -1,9 +1,9 @@
 {
-  "name": "Sim | Open-Source AI Agent Workflow Builder (Full Stack)",
+  "name": "Sim",
   "short_name": "Sim Production",
   "description": "Build and run AI agent workflows visually. App, realtime, cron, pgvector.",
   "category": "AI/ML",
-  "image": "https://raw.githubusercontent.com/two-workspaces/sim/main/icon.png",
+  "image": "https://raw.githubusercontent.com/simstudioai/sim/edf5f0a47da8147466cb893c0a1666058331d42e/apps/sim/public/brandbook/icon/green.svg",
   "id": "e1008456-7b2b-483f-a3fb-b8b8f8a10f2c",
   "published": true
 }
